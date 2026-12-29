@@ -35,7 +35,7 @@ author = 'David Alger'
 version = ''
 release = ''
 
-exclude_patterns = ['_build', '.venv']
+exclude_patterns = ['_build', '.venv', 'README.md']
 
 html_theme = "sphinx_rtd_theme"
 html_show_sourcelink = False
